@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:164E63&height=220&section=header&text=MOHAMMED%20IRFAN%20FAZIL&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20%7C%20Automotive%20%26%20ADAS&descAlignY=60&descSize=19"/>
@@ -557,7 +556,6 @@ Electronics & Communication Engineering
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:164E63&height=120&section=footer"/>
 
 </div>
-## Hi there 👋
 
 <!--
 **mohammedIrfanfazil/mohammedIrfanfazil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
