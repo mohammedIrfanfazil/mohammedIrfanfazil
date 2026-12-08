@@ -3,8 +3,16 @@
      MOHAMMED IRFAN FAZIL | GITHUB PROFILE README
      EMBEDDED SYSTEMS | AUTOMOTIVE | ADAS
 ====================================================== -->
+<div align="center">
+
+<img src="./assets/automotive-blueprint-header.png"
+     width="100%"
+     alt="Automotive Engineering Blueprint Header"/>
+
+</div>
 
 <div align="center">
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:050B1E,45:073B66,100:00CFFF&text=MOHAMMED%20IRFAN%20FAZIL&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=EMBEDDED%20SYSTEMS%20%7C%20AUTOMOTIVE%20%7C%20ADAS&descSize=17&descAlignY=70&animation=fadeIn"/>
 
