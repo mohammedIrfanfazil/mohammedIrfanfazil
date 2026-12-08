@@ -313,23 +313,7 @@ CGPA: 6.81
 **Advanced Embedded Systems Course**  
 Emertxe Information Technologies, Bangalore | 2026–Present
 
-Government of India certified program aligned with Skill India / NSDC under ESSC – Embedded Software Engineer (QP ELE/Q1501).
-
----
-
-## ◈ GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohammedIrfanfazil&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedIrfanfazil&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=mohammedIrfanfazil&theme=tokyonight&hide_border=true"/>
-
-</div>
+Government of India certified program aligned with Skill India / NSDC under ESSC – Embedded Software Engineer (QP ELE/Q1501)
 
 ---
 
