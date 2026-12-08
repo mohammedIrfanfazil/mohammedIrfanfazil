@@ -369,24 +369,6 @@ Government of India certified program aligned with Skill India / NSDC under ESSC
 
 ---
 
-<!-- ================ GITHUB ANALYTICS ================ -->
-
-<h2 align="center">◈ GITHUB PERFORMANCE MONITOR</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohammedIrfanfazil&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedIrfanfazil&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=mohammedIrfanfazil&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
 <!-- ================ CONNECT ================ -->
 
 <h2 align="center">◈ CONNECT WITH THE ENGINEER</h2>
